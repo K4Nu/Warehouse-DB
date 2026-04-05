@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Models/">
+    <File Path="Product.cs" />
+  </Folder>
+  <Folder Name="/NewFolder1/">
+    <File Path="DatabaseHelper.cs" />
+  </Folder>
+  <Project Path="WarehouseDB.csproj" />
+</Solution>
